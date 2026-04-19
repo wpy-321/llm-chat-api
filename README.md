@@ -165,6 +165,15 @@ def get_llm_service(provider: Provider) -> LLMServiceBase:
 
 4. 在 `.env` 中补充配置和 `config.py` 中添加对应字段即可。
 
+
+## TODO 
+
+- **多轮对话管理** — 滑动窗口 + 历史摘要双策略
+- **语义缓存 (Semantic Cache)** — 基于 Redis/内存
+- **滑动窗口限流** — 支持 Redis 精确限流 / 内存限流两种模式
+- **统一异常处理** — 全局 exception handler + 结构化错误响应
+- **结构化日志** — JSON 格式，支持请求追踪 (request_id)
+
 ## License
 
 MIT
